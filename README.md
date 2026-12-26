@@ -1,4 +1,4 @@
-<p align="center"><img src="bilder/icon.png" width="96" alt=""></p>
+![CR-Rechner und Encounter-Builder](bilder/titel.jpg)
 
 <h1 align="center">CR-Rechner &amp; Encounter-Builder</h1>
 
