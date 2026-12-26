@@ -1,36 +1,43 @@
-![CR-Rechner und Encounter-Builder](bilder/titel.jpg)
+![CR Calculator & Encounter Builder](bilder/titel.jpg)
 
-<h1 align="center">CR-Rechner &amp; Encounter-Builder</h1>
+<h1 align="center">CR Calculator &amp; Encounter Builder</h1>
 
-<p align="center">Wie stark ist dein Monster wirklich, und schafft deine Gruppe den Kampf?<br>
-Ein kostenloses Windows-Programm für D&amp;D 5e (2014 und 2024), auf Deutsch und Englisch.</p>
+<p align="center">How strong is your monster really, and can your party win the fight?<br>
+A free Windows app for D&amp;D 5e (2014 and 2024).</p>
 
-<p align="center"><a href="https://github.com/tdddyber/CR-Rechner-Download/releases/latest/download/CR-Rechner.exe"><b>⬇ CR-Rechner.exe herunterladen</b></a></p>
+<p align="center"><a href="https://github.com/tdddyber/CR-Rechner-Download/releases/latest/download/CR-Rechner.exe"><b>⬇ Download CR-Rechner.exe</b></a></p>
 
-![Der CR eines Monsters wird berechnet](bilder/monster.jpg)
+<p align="center">🇬🇧 English and 🇩🇪 German: switch any time with <b>DE / EN</b> at the top right.<br>
+Made by a German creator, which is why the file is called “CR-Rechner” (German for “CR calculator”).</p>
 
-## Was es kann
+![Calculating a monster's CR](bilder/monster.jpg)
 
-- **CR berechnen:** Werte eintragen oder einen Statblock einfügen. Du siehst sofort, was den CR nach oben oder unten zieht.
-- **Kämpfe planen:** Monster und Gruppe auswählen. Das Programm zeigt die Schwierigkeit nach den Regeln und aus einem durchgerechneten Kampf.
-- **Ganzer Abend:** mehrere Kämpfe mit Rasten hintereinander.
-- **Eigene Inhalte holen:** Charaktere, Monster, Klassen, Völker und Feats, auf die dein D&D-Beyond-Konto Zugriff hat.
-- **Ohne Internet:** Rechnen geht offline. Über 300 freie Monster sind schon dabei.
+## What it does
 
-![Ein Kampf wird geplant](bilder/encounter.jpg)
+- **Calculate CR:** enter the stats or paste a stat block. You see right away what pushes the CR up or down.
+- **Plan encounters:** pick monsters and a party. The app shows the difficulty by the rules and from a fight it plays through round by round.
+- **Whole session:** several fights in a row, with rests in between.
+- **Bring your own content:** characters, monsters, classes, species and feats that your D&D Beyond account has access to.
+- **Works offline:** all calculations run without internet. More than 300 free monsters are included.
 
-## So geht's
+![Planning an encounter](bilder/encounter.jpg)
 
-1. [CR-Rechner.exe](https://github.com/tdddyber/CR-Rechner-Download/releases/latest/download/CR-Rechner.exe) herunterladen und doppelklicken. Installieren musst du nichts.
-2. Windows warnt vielleicht, weil das Programm nicht signiert ist. Wenn du ihm vertraust: **Weitere Informationen** → **Trotzdem ausführen**.
-3. Gibt es eine neue Version, meldet sich das Programm beim Start. Ein Klick auf **Jetzt aktualisieren** genügt, deine Sachen bleiben erhalten.
+## Getting started
 
-## Deine Daten
+1. Download [CR-Rechner.exe](https://github.com/tdddyber/CR-Rechner-Download/releases/latest/download/CR-Rechner.exe) and double-click it. There is nothing to install.
+2. Windows may show a warning because the app isn't signed. If you trust it, click **More info** → **Run anyway**.
+3. When a new version is out, the app tells you at startup. Click **Update now** and you're done. Your saved data is kept.
 
-Alles, was du speicherst, bleibt auf deinem PC. Die Anmeldung bei D&D Beyond ist freiwillig, wird verschlüsselt auf deinem PC gespeichert und geht nur an D&D Beyond.
+## Your data
 
-## Rechtliches
+Everything you save stays on your PC. Signing in to D&D Beyond is optional. Your sign-in is stored encrypted on your PC and is only sent to D&D Beyond.
 
-Ein Fan-Projekt, kein offizielles Produkt. Es gehört nicht zu Wizards of the Coast oder D&D Beyond und wird nicht von ihnen unterstützt.
+## Auf Deutsch
+
+Die App gibt es komplett auf Deutsch. Oben rechts stellst du mit **DE / EN** die Sprache um. Der Ersteller kommt aus Deutschland, du kannst also auch gern auf Deutsch schreiben.
+
+## Legal
+
+This is a fan project, not an official product. It is not affiliated with or endorsed by Wizards of the Coast or D&D Beyond.
 
 This work includes material from the System Reference Document 5.1 and the System Reference Document 5.2 by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. Both are licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
