@@ -1,4 +1,4 @@
-![CR Encounter Builder](bilder/titel.jpg)
+![CR Encounter Builder](bilder/titel.webp)
 
 <h1 align="center">CR Encounter Builder</h1>
 
@@ -10,7 +10,7 @@ A free Windows app for D&amp;D 5e (2014 and 2024).</p>
 <p align="center">🇬🇧 English and 🇩🇪 German: switch any time with <b>DE / EN</b> at the top right.<br>
 Made by a German creator.</p>
 
-![Calculating a monster's CR](bilder/monster.jpg)
+![Calculating a monster's CR](bilder/monster.webp)
 
 ## What it does
 
@@ -20,7 +20,37 @@ Made by a German creator.</p>
 - **Bring your own content:** characters, monsters, classes, species and feats that your D&D Beyond account has access to.
 - **Works offline:** all calculations run without internet. More than 300 free monsters are included.
 
-![Planning an encounter](bilder/encounter.jpg)
+![Planning an encounter](bilder/encounter.webp)
+
+## What's new in 1.3
+
+Everything that changed since 1.2.
+
+**New**
+
+- **Ability collection:** build monsters with ready-made abilities from more than 300 monsters, save your own with ☆ and reuse them.
+- **Spells for your enemies:** more than 50 spells to insert. DC and attack adjust to your monster.
+- **Collection:** everyone you got once is saved, so you can quickly put together a different party each session (handy for West Marches). Character sheets also open as PDF or JSON.
+- **Tour:** an introduction to every area with language choice on the very first start, a short tour of new things after an update, and a “?” button with help for each area.
+- **Get characters by ticking them:** sign in to D&D Beyond once and pick from your characters, or from the players in your campaigns. Links still work too.
+- **Real character values:** AC (armor, shield, bonuses, Mage Armor) and magic item bonuses now come from the D&D Beyond character sheet.
+- **Strengths at a glance:** every character shows what they are good at, such as melee, ranged, spells, control or toughness.
+- **Look things up:** click a class, species, feat, magic item or spell to read its text and see what the app counts it as. Spells also show their keywords.
+- **Control spells count:** spellcasters are rated higher at high levels, and strong control spells on the character sheet make a difference.
+- **One-click updates for characters:** no need to paste the link again.
+- **Right-click menu** in text fields: copy, paste and more.
+- **Update notes:** with every update the app tells you what changed.
+
+**Fixed**
+
+- Many more feats are recognised, and they only count as a strength with a fitting weapon.
+- The weapon decides the ability: ranged DEX, melee STR, finesse and Monk weapons the higher of the two.
+- Party teamwork uses real spells and weapons instead of only the class.
+- Texts such as "can't be knocked Prone" or "regains no Hit Points" are no longer counted as a benefit.
+- Feats you remove stay removed after an update.
+- An incomplete item no longer stops the character import.
+
+Tip: after updating the app, click **Update all** once for your party to get the new values.
 
 ## Getting started
 
