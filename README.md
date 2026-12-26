@@ -1,14 +1,14 @@
-![CR Calculator & Encounter Builder](bilder/titel.jpg)
+![CR Encounter Builder](bilder/titel.jpg)
 
-<h1 align="center">CR Calculator &amp; Encounter Builder</h1>
+<h1 align="center">CR Encounter Builder</h1>
 
 <p align="center">How strong is your monster really, and can your party win the fight?<br>
 A free Windows app for D&amp;D 5e (2014 and 2024).</p>
 
-<p align="center"><a href="https://github.com/tdddyber/CR-Rechner-Download/releases/latest/download/CR-Rechner.exe"><b>⬇ Download CR-Rechner.exe</b></a></p>
+<p align="center"><a href="https://github.com/tdddyber/CR-Encounter-Builder/releases/latest/download/CR-Encounter-Builder.exe"><b>⬇ Download CR-Encounter-Builder.exe</b></a></p>
 
 <p align="center">🇬🇧 English and 🇩🇪 German: switch any time with <b>DE / EN</b> at the top right.<br>
-Made by a German creator, which is why the file is called “CR-Rechner” (German for “CR calculator”).</p>
+Made by a German creator.</p>
 
 ![Calculating a monster's CR](bilder/monster.jpg)
 
@@ -24,7 +24,7 @@ Made by a German creator, which is why the file is called “CR-Rechner” (Germ
 
 ## Getting started
 
-1. Download [CR-Rechner.exe](https://github.com/tdddyber/CR-Rechner-Download/releases/latest/download/CR-Rechner.exe) and double-click it. There is nothing to install.
+1. Download [CR-Encounter-Builder.exe](https://github.com/tdddyber/CR-Encounter-Builder/releases/latest/download/CR-Encounter-Builder.exe) and double-click it. There is nothing to install.
 2. Windows may show a warning because the app isn't signed. If you trust it, click **More info** → **Run anyway**.
 3. When a new version is out, the app tells you at startup. Click **Update now** and you're done. Your saved data is kept.
 
