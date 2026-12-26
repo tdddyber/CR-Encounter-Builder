@@ -7,7 +7,7 @@ A free Windows app for D&amp;D 5e (2014 and 2024).</p>
 
 <p align="center"><a href="https://github.com/tdddyber/CR-Encounter-Builder/releases/latest/download/CR-Encounter-Builder.exe"><b>⬇ Download CR-Encounter-Builder.exe</b></a></p>
 
-<p align="center">🇬🇧 English and 🇩🇪 German: switch any time with <b>DE / EN</b> at the top right.<br>
+<p align="center">en English and 🇩🇪 German: switch any time with <b>DE / EN</b> at the top right.<br>
 Made by a German creator.</p>
 
 ![Calculating a monster's CR](bilder/monster.jpg)
