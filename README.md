@@ -34,7 +34,7 @@ Everything you save stays on your PC. Signing in to D&D Beyond is optional. Your
 
 ## Auf Deutsch
 
-Die App gibt es komplett auf Deutsch. Oben rechts stellst du mit **DE / EN** die Sprache um. Der Ersteller kommt aus Deutschland, du kannst also auch gern auf Deutsch schreiben.
+Die App gibt es komplett auf Deutsch. Oben rechts stellst du mit **DE / EN** die Sprache um. Sie stammt auch aus deutscher Hand.
 
 ## Legal
 
