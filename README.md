@@ -3,9 +3,9 @@
 <h1 align="center">CR Encounter Builder</h1>
 
 <p align="center">How strong is your monster really, and can your party win the fight?<br>
-A free Windows app for D&amp;D 5e (2014 and 2024).</p>
+A free app for Windows and Android for D&amp;D 5e (2014 and 2024).</p>
 
-<p align="center"><a href="https://github.com/tdddyber/CR-Encounter-Builder/releases/latest/download/CR-Encounter-Builder.exe"><b>⬇ Download CR-Encounter-Builder.exe</b></a></p>
+<p align="center"><a href="https://github.com/tdddyber/CR-Encounter-Builder/releases/latest/download/CR-Encounter-Builder.exe"><b>⬇ Download for Windows</b></a> &nbsp;·&nbsp; <a href="https://github.com/tdddyber/CR-Encounter-Builder/releases/latest/download/CR-Encounter-Builder.apk"><b>⬇ Download for Android</b></a></p>
 
 <p align="center">en English and 🇩🇪 German: switch any time with <b>DE / EN</b> at the top right.<br>
 Made by a German creator.</p>
@@ -22,7 +22,12 @@ Made by a German creator.</p>
 
 ![Planning an encounter](bilder/encounter.webp)
 
-## What's new in 1.3
+## What's new in 1.4
+
+- **Android app:** use everything on your phone, also without internet. Your saved things come along from your PC.
+- **Sync PC and phone:** connect both apps to one file in your Google Drive, and your saved characters, monsters and encounters stay the same on both. No Google sign-in inside the app.
+
+## What was new in 1.3
 
 Everything that changed since 1.2.
 
@@ -52,15 +57,23 @@ Everything that changed since 1.2.
 
 Tip: after updating the app, click **Update all** once for your party to get the new values.
 
-## Getting started
+## Getting started on Windows
 
 1. Download [CR-Encounter-Builder.exe](https://github.com/tdddyber/CR-Encounter-Builder/releases/latest/download/CR-Encounter-Builder.exe) and double-click it. There is nothing to install.
 2. Windows may show a warning because the app isn't signed. If you trust it, click **More info** → **Run anyway**.
 3. When a new version is out, the app tells you at startup. Click **Update now** and you're done. Your saved data is kept.
 
+## Getting started on Android
+
+1. Open this page on your phone and download [CR-Encounter-Builder.apk](https://github.com/tdddyber/CR-Encounter-Builder/releases/latest/download/CR-Encounter-Builder.apk) (Android 8 or newer).
+2. Open the file. Android asks once whether your browser may install apps. Allow it and tap **Install**.
+3. Bring your things along: on your PC open **Data** → **Export everything**, send the file to your phone and open it there with **Data** → **Import file**. Or keep both in sync with **Data** → **Sync PC and phone** (needs Google Drive for desktop on your PC).
+
+Signing in to D&D Beyond and reading PDFs only works on Windows. There is no iPhone version.
+
 ## Your data
 
-Everything you save stays on your PC. Signing in to D&D Beyond is optional. Your sign-in is stored encrypted on your PC and is only sent to D&D Beyond.
+Everything you save stays on your device. Signing in to D&D Beyond is optional. Your sign-in is stored encrypted on your PC and is only sent to D&D Beyond.
 
 ## Auf Deutsch
 
